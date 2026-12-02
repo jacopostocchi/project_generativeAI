@@ -1,0 +1,124 @@
+{
+  "variant": "scale=0.4+blur=1.0",
+  "rows": [
+    {
+      "doc": "INV-001",
+      "outcome": "correct",
+      "fields": {
+        "invoice_number": "INV-001-LU",
+        "purchase_order": "PO-2026-0431",
+        "currency": "EUR",
+        "net_amount": "1 280.80",
+        "vat_amount": "217.74",
+        "total_amount": "1 498.54"
+      },
+      "parsed": {
+        "net": 1280.8,
+        "vat": 217.74,
+        "total": 1498.54
+      },
+      "checks_fired": [],
+      "call_failures": [],
+      "variant": "scale=0.4+blur=1.0",
+      "elapsed_s": 36.99,
+      "trace_id": "48d83cca57ad"
+    },
+    {
+      "doc": "INV-002",
+      "outcome": "correct",
+      "fields": {
+        "invoice_number": "INV-002-LU",
+        "purchase_order": null,
+        "currency": "EUR",
+        "net_amount": "727.35",
+        "vat_amount": "123.65",
+        "total_amount": "851.00"
+      },
+      "parsed": {
+        "net": 727.35,
+        "vat": 123.65,
+        "total": 851.0
+      },
+      "checks_fired": [],
+      "call_failures": [],
+      "variant": "scale=0.4+blur=1.0",
+      "elapsed_s": 32.39,
+      "trace_id": "6ff465b02b71"
+    },
+    {
+      "doc": "INV-003",
+      "outcome": "refused",
+      "fields": {
+        "invoice_number": "INV-003-LU",
+        "purchase_order": "PO-2026-0447",
+        "currency": null,
+        "net_amount": "965.15",
+        "vat_amount": "164.08",
+        "total_amount": null
+      },
+      "parsed": {
+        "net": 965.15,
+        "vat": 164.08,
+        "total": null
+      },
+      "checks_fired": [
+        "missing amount: total"
+      ],
+      "call_failures": [],
+      "variant": "scale=0.4+blur=1.0",
+      "elapsed_s": 96.49,
+      "trace_id": "6077f6e37f9b"
+    },
+    {
+      "doc": "INV-004",
+      "outcome": "correct",
+      "fields": {
+        "invoice_number": "INV-004-LU",
+        "purchase_order": "PO-2026-0452",
+        "currency": "EUR",
+        "net_amount": "2 091.40",
+        "vat_amount": "355.54",
+        "total_amount": "2 446.94"
+      },
+      "parsed": {
+        "net": 2091.4,
+        "vat": 355.54,
+        "total": 2446.94
+      },
+      "checks_fired": [],
+      "call_failures": [],
+      "variant": "scale=0.4+blur=1.0",
+      "elapsed_s": 41.15,
+      "trace_id": "d70c0df9b60c"
+    },
+    {
+      "doc": "INV-005",
+      "outcome": "correct",
+      "fields": {
+        "invoice_number": "INV-005-LU",
+        "purchase_order": "PO-2026-0468",
+        "currency": "EUR",
+        "net_amount": "704.00",
+        "vat_amount": "119.68",
+        "total_amount": "823.68"
+      },
+      "parsed": {
+        "net": 704.0,
+        "vat": 119.68,
+        "total": 823.68
+      },
+      "checks_fired": [],
+      "call_failures": [],
+      "variant": "scale=0.4+blur=1.0",
+      "elapsed_s": 43.65,
+      "trace_id": "3655591cdc18"
+    }
+  ],
+  "tally": {
+    "correct": 4,
+    "WRONG": 0,
+    "caught": 0,
+    "refused": 1,
+    "false_alarm": 0
+  }
+}
